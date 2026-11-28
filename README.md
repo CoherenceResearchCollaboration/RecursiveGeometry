@@ -1,19 +1,9 @@
 # Recursive Geometry of Atomic Spectra  
-### *Research Series and Software Reproducibility Pack*
 
-# Status notice
-
-This repository is preserved as a historical reproducibility pack for the Recursive Geometry / early Thread Frame work.
-
-It remains useful for provenance, code review, and reconstruction of earlier analyses. However, the current program no longer treats this repository as the live claim ceiling.
-
-Thread Frame is now being rebuilt as a levels-first spectroscopic audit instrument with stronger provenance, null comparisons, covariance handling, observed-channel cycle closure, and admission gates.
-
-Current research home:
-
-https://www.lucernaveritas.ai/
-
-The historic record follows.
+> [!IMPORTANT]
+> **Historical archive.** This repository preserves the original scripts, data pointers, and results for reproducibility. The universal-slope and intercept-transport interpretations are not current claims. The levels-first method survives in the revised Thread Frame.
+>
+> **Current research and status notes:** [Lucerna Veritas Research Archive](https://www.lucernaveritas.ai/research-archive). The original files and release history remain available below.
 
 ---
 
@@ -25,7 +15,7 @@ The historic record follows.
 ![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)
 
 **Series Overview**  
-This repository unifies all open-source research software and data pipelines for the *Coherence Research Collaboration* series:  
+This historical repository collects research software and data pipelines from the early *Coherence Research Collaboration* series:  
 
 | Paper / Module | DOI | Description |
 |----------------|-----|--------------|
@@ -35,7 +25,7 @@ This repository unifies all open-source research software and data pipelines for
 
 ---
 
-**Latest preprint:** [10.5281/zenodo.17167687](https://doi.org/10.5281/zenodo.17167687)  
+**Original series preprint:** [10.5281/zenodo.17167687](https://doi.org/10.5281/zenodo.17167687)  
 **Other works:** [10.5281/zenodo.17335815](https://doi.org/10.5281/zenodo.17335815)  
 **This version (v2):** [10.5281/zenodo.17188444](https://doi.org/10.5281/zenodo.17188444)  
 **Narrative:** https://www.thecoherencecode.com  
